@@ -309,8 +309,7 @@ export default function App() {
              <UnicornStudio 
                projectId="iOxnKOUqv8BvVWzrnkv6" 
                width={dimensions.width * 1.2} 
-               height={dimensions.height * 1.2} 
-               options={{ dpi: 1.5, scale: 1.1 }}
+               height={dimensions.height * 1.2}
              />
           )}
         </div>
